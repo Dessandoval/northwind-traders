@@ -34,6 +34,7 @@ public class App {
                 System.out.printf("%s: $%.2f%n", name, price);
             }
         } catch (SQLException e) {
+            System.out.println("Error Data Base could not be read");
 //            e.printStackTrace();
         }
     }
